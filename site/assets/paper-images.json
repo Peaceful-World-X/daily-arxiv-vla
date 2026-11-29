@@ -69778,5 +69778,83 @@
     "inside_figure": true,
     "width": 800,
     "height": 583
+  },
+  "2611.28551": {
+    "title": "PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations",
+    "abs_url": "https://arxiv.org/abs/2611.28551",
+    "html_url": "https://arxiv.org/html/2611.28551v1",
+    "path": "assets/paper-images/2611.28551.webp",
+    "image_url": "https://arxiv.org/html/2611.28551v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 554
+  },
+  "2611.28509": {
+    "title": "AlpaSafe: Risk-Aware Trajectory Selection for Vision-Language-Action Models in Autonomous Driving",
+    "abs_url": "https://arxiv.org/abs/2611.28509",
+    "html_url": "https://arxiv.org/html/2611.28509v1",
+    "path": "assets/paper-images/2611.28509.webp",
+    "image_url": "https://arxiv.org/html/2611.28509v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 485
+  },
+  "2611.28346": {
+    "title": "Defending Vision-Language-Action Models against Transferable Attacks via Visual-Proprioceptive Consistency",
+    "abs_url": "https://arxiv.org/abs/2611.28346",
+    "html_url": "https://arxiv.org/html/2611.28346v1",
+    "path": "assets/paper-images/2611.28346.webp",
+    "image_url": "https://arxiv.org/html/2611.28346v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 417
+  },
+  "2611.28308": {
+    "title": "Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies",
+    "abs_url": "https://arxiv.org/abs/2611.28308",
+    "html_url": "https://arxiv.org/html/2611.28308v1",
+    "path": "assets/paper-images/2611.28308.webp",
+    "image_url": "https://arxiv.org/html/2611.28308v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 173
+  },
+  "2611.28289": {
+    "title": "Intervention-Robust VLA: Diverse Demonstrations for Robot Deployment with Safety Filters",
+    "abs_url": "https://arxiv.org/abs/2611.28289",
+    "html_url": "https://arxiv.org/html/2611.28289v1",
+    "path": "assets/paper-images/2611.28289.webp",
+    "image_url": "https://arxiv.org/html/2611.28289v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 393
+  },
+  "2611.28256": {
+    "title": "FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference",
+    "abs_url": "https://arxiv.org/abs/2611.28256",
+    "html_url": "https://arxiv.org/html/2611.28256v1",
+    "path": "assets/paper-images/2611.28256.webp",
+    "image_url": "https://arxiv.org/html/2611.28256v1",
+    "source": "playwright:figure",
+    "score": 60,
+    "content_type": "image/png",
+    "inside_figure": true,
+    "width": 800,
+    "height": 630
   }
 }
