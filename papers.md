@@ -1,5 +1,49 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-03 | Introspective Features for Failure Prediction in Vision-Language-Action Models | http://arxiv.org/abs/2612.06308 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates | http://arxiv.org/abs/2612.06252 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models | http://arxiv.org/abs/2612.06133 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Exploration through Splicing | http://arxiv.org/abs/2612.06076 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Scaling Neural Network Verification with Distributed $αβ$-CROWN | http://arxiv.org/abs/2612.06067 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks | http://arxiv.org/abs/2612.06043 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models | http://arxiv.org/abs/2612.06007 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Next-WAM: Any-to-any World Action Model for Robotic Manipulation | http://arxiv.org/abs/2612.05971 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures | http://arxiv.org/abs/2612.05836 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Learning Task Completion: Unified Training for VLA and Egocentric Video | http://arxiv.org/abs/2612.05789 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models | http://arxiv.org/abs/2612.05733 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice | http://arxiv.org/abs/2612.05720 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | What Transfers to Action: Linking VLM Capabilities to VLA Performance | http://arxiv.org/abs/2612.05699 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors | http://arxiv.org/abs/2612.05666 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT | http://arxiv.org/abs/2612.05650 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements | http://arxiv.org/abs/2612.05635 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval | http://arxiv.org/abs/2612.05625 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents | http://arxiv.org/abs/2612.05412 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies | http://arxiv.org/abs/2612.05317 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation | http://arxiv.org/abs/2612.05268 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies | http://arxiv.org/abs/2612.05230 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation | http://arxiv.org/abs/2612.05221 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL | http://arxiv.org/abs/2612.05206 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning | http://arxiv.org/abs/2612.05148 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution | http://arxiv.org/abs/2612.05133 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models | http://arxiv.org/abs/2612.05108 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision | http://arxiv.org/abs/2612.05027 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents | http://arxiv.org/abs/2612.05002 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots | http://arxiv.org/abs/2612.04953 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA | http://arxiv.org/abs/2612.04922 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | PAT: A Local Physical Agent That Teaches Its Own VLA | http://arxiv.org/abs/2612.04896 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair | http://arxiv.org/abs/2612.04796 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models | http://arxiv.org/abs/2612.04672 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation | http://arxiv.org/abs/2612.04466 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action | http://arxiv.org/abs/2612.04141 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation | http://arxiv.org/abs/2612.04110 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation | http://arxiv.org/abs/2612.04051 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation | http://arxiv.org/abs/2612.03961 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models | http://arxiv.org/abs/2612.03897 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies | http://arxiv.org/abs/2612.03855 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Action from a Reference Image | http://arxiv.org/abs/2612.03827 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection | http://arxiv.org/abs/2612.03777 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-02 | Noise-Space Safety Corrector for Vision-Language-Action Models | http://arxiv.org/abs/2612.03665 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-01 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | http://arxiv.org/abs/2612.04415 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-02 | LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning | http://arxiv.org/abs/2612.03534 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-02 | SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models | http://arxiv.org/abs/2612.03522 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-02 | World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution | http://arxiv.org/abs/2612.03472 | <details><summary>展开</summary>待生成</details> |
