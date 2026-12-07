@@ -1,5 +1,19 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-04 | Denoising Predictive Coding: End-to-End Generative World Models | http://arxiv.org/abs/2612.07941 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation | http://arxiv.org/abs/2612.07906 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation | http://arxiv.org/abs/2612.07734 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models | http://arxiv.org/abs/2612.07450 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models | http://arxiv.org/abs/2612.07033 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies | http://arxiv.org/abs/2612.07000 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection | http://arxiv.org/abs/2612.06941 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs | http://arxiv.org/abs/2612.06901 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | SpecMotion: Toward Open-Ended Robot Motion Control | http://arxiv.org/abs/2612.06860 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization | http://arxiv.org/abs/2612.06850 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models | http://arxiv.org/abs/2612.06802 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation | http://arxiv.org/abs/2612.06747 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models | http://arxiv.org/abs/2612.06518 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-03 | $Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation | http://arxiv.org/abs/2612.06431 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-03 | Introspective Features for Failure Prediction in Vision-Language-Action Models | http://arxiv.org/abs/2612.06308 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-03 | Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates | http://arxiv.org/abs/2612.06252 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-03 | S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models | http://arxiv.org/abs/2612.06133 | <details><summary>展开</summary>待生成</details> |
