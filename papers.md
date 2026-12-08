@@ -1,5 +1,56 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-07 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | http://arxiv.org/abs/2612.11628 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | http://arxiv.org/abs/2612.11604 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation | http://arxiv.org/abs/2612.11564 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World | http://arxiv.org/abs/2612.11498 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics | http://arxiv.org/abs/2612.11385 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion | http://arxiv.org/abs/2612.11135 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models | http://arxiv.org/abs/2612.11112 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts | http://arxiv.org/abs/2612.11015 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination | http://arxiv.org/abs/2612.10940 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts | http://arxiv.org/abs/2612.10763 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation | http://arxiv.org/abs/2612.10500 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation | http://arxiv.org/abs/2612.10470 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy? | http://arxiv.org/abs/2612.10458 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models | http://arxiv.org/abs/2612.10401 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning | http://arxiv.org/abs/2612.10381 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control | http://arxiv.org/abs/2612.10340 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments | http://arxiv.org/abs/2612.10315 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning | http://arxiv.org/abs/2612.10306 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies | http://arxiv.org/abs/2612.10297 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation | http://arxiv.org/abs/2612.10240 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | http://arxiv.org/abs/2612.10228 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | PhysicalHarm: Safety Testing of Foundation Models for Robotics | http://arxiv.org/abs/2612.10080 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory | http://arxiv.org/abs/2612.10030 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench | http://arxiv.org/abs/2612.09980 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | Between Policy and Controller: Post-Training Position Correction for a Frozen VLA | http://arxiv.org/abs/2612.09961 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos | http://arxiv.org/abs/2612.09925 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models | http://arxiv.org/abs/2612.09814 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model | http://arxiv.org/abs/2612.09684 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models | http://arxiv.org/abs/2612.09653 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models | http://arxiv.org/abs/2612.09598 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-06 | Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models | http://arxiv.org/abs/2612.09378 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models | http://arxiv.org/abs/2612.09185 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models | http://arxiv.org/abs/2612.09158 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | THING: Driving Frozen Vision-Based Robot Policies by Active Touch | http://arxiv.org/abs/2612.09138 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation | http://arxiv.org/abs/2612.09116 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations | http://arxiv.org/abs/2612.09076 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation | http://arxiv.org/abs/2612.08956 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations? | http://arxiv.org/abs/2612.08887 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models | http://arxiv.org/abs/2612.08770 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation | http://arxiv.org/abs/2612.08689 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO | http://arxiv.org/abs/2612.08663 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation | http://arxiv.org/abs/2612.08651 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes | http://arxiv.org/abs/2612.08624 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | DETOX: Runtime Defense for Vision-Language-Action Models under Attack | http://arxiv.org/abs/2612.08621 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs | http://arxiv.org/abs/2612.08606 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | Mixed-Initiative Hierarchical Robot Control with Procedural Memory | http://arxiv.org/abs/2612.08595 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation | http://arxiv.org/abs/2612.08581 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-05 | GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies | http://arxiv.org/abs/2612.08445 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities | http://arxiv.org/abs/2612.08218 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies | http://arxiv.org/abs/2612.08215 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-04 | Rigid 3D Object Alignment: Optimization vs. Feed-Forward Prediction | http://arxiv.org/abs/2612.08181 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-04 | Denoising Predictive Coding: End-to-End Generative World Models | http://arxiv.org/abs/2612.07941 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-04 | TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation | http://arxiv.org/abs/2612.07906 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-04 | LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation | http://arxiv.org/abs/2612.07734 | <details><summary>展开</summary>待生成</details> |
