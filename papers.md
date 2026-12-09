@@ -1,5 +1,33 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-08 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | http://arxiv.org/abs/2612.13645 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | http://arxiv.org/abs/2612.13613 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models | http://arxiv.org/abs/2612.13611 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling | http://arxiv.org/abs/2612.13580 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation | http://arxiv.org/abs/2612.13474 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding | http://arxiv.org/abs/2612.13404 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training | http://arxiv.org/abs/2612.13296 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis | http://arxiv.org/abs/2612.13258 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | PhysGuide: Steering Robotic Actions through Active Physical Perception | http://arxiv.org/abs/2612.13239 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling | http://arxiv.org/abs/2612.13192 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models | http://arxiv.org/abs/2612.13170 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics | http://arxiv.org/abs/2612.13120 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Structured Experience Distillation for VLA Self-Improvement | http://arxiv.org/abs/2612.12927 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies | http://arxiv.org/abs/2612.12919 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews | http://arxiv.org/abs/2612.12911 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model | http://arxiv.org/abs/2612.12818 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation | http://arxiv.org/abs/2612.12668 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models | http://arxiv.org/abs/2612.12638 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation | http://arxiv.org/abs/2612.12633 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs | http://arxiv.org/abs/2612.12606 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Task-Level Compute Energy of Asynchronous VLA Execution: A Preregistered Real-Robot Study | http://arxiv.org/abs/2612.12567 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies | http://arxiv.org/abs/2612.12375 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models | http://arxiv.org/abs/2612.12304 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations | http://arxiv.org/abs/2612.12116 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware | http://arxiv.org/abs/2612.12066 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving | http://arxiv.org/abs/2612.12009 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks | http://arxiv.org/abs/2612.11989 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-07 | PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models | http://arxiv.org/abs/2612.11964 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation | http://arxiv.org/abs/2612.11628 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | AnyContrast: Representing Anything with General-Purpose Contrastive Supervision | http://arxiv.org/abs/2612.11604 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-07 | GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation | http://arxiv.org/abs/2612.11564 | <details><summary>展开</summary>待生成</details> |
