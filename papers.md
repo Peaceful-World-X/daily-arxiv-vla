@@ -1,5 +1,33 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-09 | Efficient Real-World RL Post-Training in OOD Environments | http://arxiv.org/abs/2612.15351 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Steer-S1: Scaling World-Action Models via Steerability Pretraining | http://arxiv.org/abs/2612.15277 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | GeoAuto: Output-Level Geometry Supervision for Driving VLAs | http://arxiv.org/abs/2612.15210 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | PRESAGE: Predictive RErouting for Safe Action GEneration | http://arxiv.org/abs/2612.14886 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models | http://arxiv.org/abs/2612.14847 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation | http://arxiv.org/abs/2612.14717 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners | http://arxiv.org/abs/2612.14682 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs | http://arxiv.org/abs/2612.14646 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation | http://arxiv.org/abs/2612.14607 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models | http://arxiv.org/abs/2612.14599 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction | http://arxiv.org/abs/2612.14504 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation | http://arxiv.org/abs/2612.14495 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | ViewLA: Recovering Frozen VLA Performance through Active Camera Control | http://arxiv.org/abs/2612.14488 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models | http://arxiv.org/abs/2612.14455 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Dynamics-Supervised Continuous Action Learning | http://arxiv.org/abs/2612.14443 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers | http://arxiv.org/abs/2612.14407 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies | http://arxiv.org/abs/2612.14388 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Dataset as Policy: Generalizing Dexterity through Agentic Composition | http://arxiv.org/abs/2612.14378 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Bind-and-Reconstruct Post-Training for VLA In-Context Learning | http://arxiv.org/abs/2612.14355 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models | http://arxiv.org/abs/2612.14342 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back | http://arxiv.org/abs/2612.14234 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model | http://arxiv.org/abs/2612.14139 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | http://arxiv.org/abs/2612.14078 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents | http://arxiv.org/abs/2612.14069 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation | http://arxiv.org/abs/2612.14004 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs | http://arxiv.org/abs/2612.13899 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment | http://arxiv.org/abs/2612.13815 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-08 | Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations | http://arxiv.org/abs/2612.13810 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-08 | Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models | http://arxiv.org/abs/2612.13645 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-08 | VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms | http://arxiv.org/abs/2612.13613 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-08 | VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models | http://arxiv.org/abs/2612.13611 | <details><summary>展开</summary>待生成</details> |

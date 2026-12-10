@@ -1,5 +1,733 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Efficient Real-World RL Post-Training in OOD Environments",
+    "link": "http://arxiv.org/abs/2612.15351",
+    "arxiv_id": "2612.15351",
+    "detail_path": "papers/2612.15351/",
+    "cover_path": "covers/2612.15351/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15351.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+    "link": "http://arxiv.org/abs/2612.15277",
+    "arxiv_id": "2612.15277",
+    "detail_path": "papers/2612.15277/",
+    "cover_path": "covers/2612.15277/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15277.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+    "link": "http://arxiv.org/abs/2612.15210",
+    "arxiv_id": "2612.15210",
+    "detail_path": "papers/2612.15210/",
+    "cover_path": "covers/2612.15210/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15210.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+    "link": "http://arxiv.org/abs/2612.14886",
+    "arxiv_id": "2612.14886",
+    "detail_path": "papers/2612.14886/",
+    "cover_path": "covers/2612.14886/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14886.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.14847",
+    "arxiv_id": "2612.14847",
+    "detail_path": "papers/2612.14847/",
+    "cover_path": "covers/2612.14847/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14847.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+    "link": "http://arxiv.org/abs/2612.14717",
+    "arxiv_id": "2612.14717",
+    "detail_path": "papers/2612.14717/",
+    "cover_path": "covers/2612.14717/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14717.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+    "link": "http://arxiv.org/abs/2612.14682",
+    "arxiv_id": "2612.14682",
+    "detail_path": "papers/2612.14682/",
+    "cover_path": "covers/2612.14682/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14682.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+    "link": "http://arxiv.org/abs/2612.14646",
+    "arxiv_id": "2612.14646",
+    "detail_path": "papers/2612.14646/",
+    "cover_path": "covers/2612.14646/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14646.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+    "link": "http://arxiv.org/abs/2612.14607",
+    "arxiv_id": "2612.14607",
+    "detail_path": "papers/2612.14607/",
+    "cover_path": "covers/2612.14607/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14607.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.14599",
+    "arxiv_id": "2612.14599",
+    "detail_path": "papers/2612.14599/",
+    "cover_path": "covers/2612.14599/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14599.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+    "link": "http://arxiv.org/abs/2612.14504",
+    "arxiv_id": "2612.14504",
+    "detail_path": "papers/2612.14504/",
+    "cover_path": "covers/2612.14504/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14504.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+    "link": "http://arxiv.org/abs/2612.14495",
+    "arxiv_id": "2612.14495",
+    "detail_path": "papers/2612.14495/",
+    "cover_path": "covers/2612.14495/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14495.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+    "link": "http://arxiv.org/abs/2612.14488",
+    "arxiv_id": "2612.14488",
+    "detail_path": "papers/2612.14488/",
+    "cover_path": "covers/2612.14488/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14488.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+    "link": "http://arxiv.org/abs/2612.14455",
+    "arxiv_id": "2612.14455",
+    "detail_path": "papers/2612.14455/",
+    "cover_path": "covers/2612.14455/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14455.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Dynamics-Supervised Continuous Action Learning",
+    "link": "http://arxiv.org/abs/2612.14443",
+    "arxiv_id": "2612.14443",
+    "detail_path": "papers/2612.14443/",
+    "cover_path": "covers/2612.14443/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14443.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+    "link": "http://arxiv.org/abs/2612.14407",
+    "arxiv_id": "2612.14407",
+    "detail_path": "papers/2612.14407/",
+    "cover_path": "covers/2612.14407/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14407.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+    "link": "http://arxiv.org/abs/2612.14388",
+    "arxiv_id": "2612.14388",
+    "detail_path": "papers/2612.14388/",
+    "cover_path": "covers/2612.14388/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14388.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "link": "http://arxiv.org/abs/2612.14378",
+    "arxiv_id": "2612.14378",
+    "detail_path": "papers/2612.14378/",
+    "cover_path": "covers/2612.14378/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14378.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+    "link": "http://arxiv.org/abs/2612.14355",
+    "arxiv_id": "2612.14355",
+    "detail_path": "papers/2612.14355/",
+    "cover_path": "covers/2612.14355/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14355.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.14342",
+    "arxiv_id": "2612.14342",
+    "detail_path": "papers/2612.14342/",
+    "cover_path": "covers/2612.14342/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14342.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+    "link": "http://arxiv.org/abs/2612.14234",
+    "arxiv_id": "2612.14234",
+    "detail_path": "papers/2612.14234/",
+    "cover_path": "covers/2612.14234/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
+    "link": "http://arxiv.org/abs/2612.14139",
+    "arxiv_id": "2612.14139",
+    "detail_path": "papers/2612.14139/",
+    "cover_path": "covers/2612.14139/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.14078",
+    "arxiv_id": "2612.14078",
+    "detail_path": "papers/2612.14078/",
+    "cover_path": "covers/2612.14078/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+    "link": "http://arxiv.org/abs/2612.14069",
+    "arxiv_id": "2612.14069",
+    "detail_path": "papers/2612.14069/",
+    "cover_path": "covers/2612.14069/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation",
+    "link": "http://arxiv.org/abs/2612.14004",
+    "arxiv_id": "2612.14004",
+    "detail_path": "papers/2612.14004/",
+    "cover_path": "covers/2612.14004/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+    "link": "http://arxiv.org/abs/2612.13899",
+    "arxiv_id": "2612.13899",
+    "detail_path": "papers/2612.13899/",
+    "cover_path": "covers/2612.13899/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment",
+    "link": "http://arxiv.org/abs/2612.13815",
+    "arxiv_id": "2612.13815",
+    "detail_path": "papers/2612.13815/",
+    "cover_path": "covers/2612.13815/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+    "link": "http://arxiv.org/abs/2612.13810",
+    "arxiv_id": "2612.13810",
+    "detail_path": "papers/2612.13810/",
+    "cover_path": "covers/2612.13810/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
     "date": "2026-12-08",
     "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
     "link": "http://arxiv.org/abs/2612.13645",
