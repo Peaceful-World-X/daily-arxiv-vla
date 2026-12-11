@@ -1,5 +1,22 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-10 | Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation | http://arxiv.org/abs/2612.17206 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent | http://arxiv.org/abs/2612.17172 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Real-Time VLAs with World Model Foresight | http://arxiv.org/abs/2612.17132 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | From My Robot to Yours: Turning Local Experience into Transferable Robot Skills | http://arxiv.org/abs/2612.17072 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models | http://arxiv.org/abs/2612.17024 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos | http://arxiv.org/abs/2612.16918 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning | http://arxiv.org/abs/2612.16706 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | PhAIL: Real-Robot Policy Benchmarking from First Principles | http://arxiv.org/abs/2612.16633 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation | http://arxiv.org/abs/2612.16579 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control | http://arxiv.org/abs/2612.16461 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models | http://arxiv.org/abs/2612.16444 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models | http://arxiv.org/abs/2612.16438 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery | http://arxiv.org/abs/2612.16278 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Visual State-Attention Stagnation for Detecting and Escaping VLA Failures | http://arxiv.org/abs/2612.16143 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies | http://arxiv.org/abs/2612.16123 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models | http://arxiv.org/abs/2612.15996 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-09 | FoosBench: A Real-Robot Adversarial Benchmark | http://arxiv.org/abs/2612.15836 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-09 | Efficient Real-World RL Post-Training in OOD Environments | http://arxiv.org/abs/2612.15351 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-09 | Steer-S1: Scaling World-Action Models via Steerability Pretraining | http://arxiv.org/abs/2612.15277 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-09 | GeoAuto: Output-Level Geometry Supervision for Driving VLAs | http://arxiv.org/abs/2612.15210 | <details><summary>展开</summary>待生成</details> |

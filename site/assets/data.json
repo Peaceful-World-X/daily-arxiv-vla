@@ -1,5 +1,447 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+    "link": "http://arxiv.org/abs/2612.17206",
+    "arxiv_id": "2612.17206",
+    "detail_path": "papers/2612.17206/",
+    "cover_path": "covers/2612.17206/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17206.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "link": "http://arxiv.org/abs/2612.17172",
+    "arxiv_id": "2612.17172",
+    "detail_path": "papers/2612.17172/",
+    "cover_path": "covers/2612.17172/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17172.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "link": "http://arxiv.org/abs/2612.17132",
+    "arxiv_id": "2612.17132",
+    "detail_path": "papers/2612.17132/",
+    "cover_path": "covers/2612.17132/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17132.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "link": "http://arxiv.org/abs/2612.17072",
+    "arxiv_id": "2612.17072",
+    "detail_path": "papers/2612.17072/",
+    "cover_path": "covers/2612.17072/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17072.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.17024",
+    "arxiv_id": "2612.17024",
+    "detail_path": "papers/2612.17024/",
+    "cover_path": "covers/2612.17024/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17024.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "link": "http://arxiv.org/abs/2612.16918",
+    "arxiv_id": "2612.16918",
+    "detail_path": "papers/2612.16918/",
+    "cover_path": "covers/2612.16918/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16918.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+    "link": "http://arxiv.org/abs/2612.16706",
+    "arxiv_id": "2612.16706",
+    "detail_path": "papers/2612.16706/",
+    "cover_path": "covers/2612.16706/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16706.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+    "link": "http://arxiv.org/abs/2612.16633",
+    "arxiv_id": "2612.16633",
+    "detail_path": "papers/2612.16633/",
+    "cover_path": "covers/2612.16633/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16633.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+    "link": "http://arxiv.org/abs/2612.16579",
+    "arxiv_id": "2612.16579",
+    "detail_path": "papers/2612.16579/",
+    "cover_path": "covers/2612.16579/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16579.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+    "link": "http://arxiv.org/abs/2612.16461",
+    "arxiv_id": "2612.16461",
+    "detail_path": "papers/2612.16461/",
+    "cover_path": "covers/2612.16461/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16461.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.16444",
+    "arxiv_id": "2612.16444",
+    "detail_path": "papers/2612.16444/",
+    "cover_path": "covers/2612.16444/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16444.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.16438",
+    "arxiv_id": "2612.16438",
+    "detail_path": "papers/2612.16438/",
+    "cover_path": "covers/2612.16438/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16438.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+    "link": "http://arxiv.org/abs/2612.16278",
+    "arxiv_id": "2612.16278",
+    "detail_path": "papers/2612.16278/",
+    "cover_path": "covers/2612.16278/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16278.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+    "link": "http://arxiv.org/abs/2612.16143",
+    "arxiv_id": "2612.16143",
+    "detail_path": "papers/2612.16143/",
+    "cover_path": "covers/2612.16143/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16143.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+    "link": "http://arxiv.org/abs/2612.16123",
+    "arxiv_id": "2612.16123",
+    "detail_path": "papers/2612.16123/",
+    "cover_path": "covers/2612.16123/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.16123.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.15996",
+    "arxiv_id": "2612.15996",
+    "detail_path": "papers/2612.15996/",
+    "cover_path": "covers/2612.15996/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15996.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+    "link": "http://arxiv.org/abs/2612.15836",
+    "arxiv_id": "2612.15836",
+    "detail_path": "papers/2612.15836/",
+    "cover_path": "covers/2612.15836/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.15836.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
     "date": "2026-12-09",
     "title": "Efficient Real-World RL Post-Training in OOD Environments",
     "link": "http://arxiv.org/abs/2612.15351",
@@ -526,7 +968,7 @@
     "arxiv_id": "2612.14234",
     "detail_path": "papers/2612.14234/",
     "cover_path": "covers/2612.14234/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14234.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -552,7 +994,7 @@
     "arxiv_id": "2612.14139",
     "detail_path": "papers/2612.14139/",
     "cover_path": "covers/2612.14139/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14139.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -578,7 +1020,7 @@
     "arxiv_id": "2612.14078",
     "detail_path": "papers/2612.14078/",
     "cover_path": "covers/2612.14078/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.14078.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
