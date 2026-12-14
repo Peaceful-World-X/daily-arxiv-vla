@@ -1,5 +1,18 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-11 | ArcheOne-3D: Grounding Any 3D Object in the Wild | http://arxiv.org/abs/2612.19038 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | http://arxiv.org/abs/2612.19034 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | http://arxiv.org/abs/2612.19032 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot | http://arxiv.org/abs/2612.18668 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations | http://arxiv.org/abs/2612.18383 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Beyond Task Success in Language-Conditioned Robotics | http://arxiv.org/abs/2612.18169 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | A Generalist via Latent Actions for Real-World Robot Manipulation | http://arxiv.org/abs/2612.18079 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference | http://arxiv.org/abs/2612.17963 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving | http://arxiv.org/abs/2612.17955 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models | http://arxiv.org/abs/2612.17896 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies | http://arxiv.org/abs/2612.17870 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | Rethinking Exploration in Online RL with Diffusion-Based Robot Policies | http://arxiv.org/abs/2612.17766 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-10 | NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation | http://arxiv.org/abs/2612.17748 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-10 | Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation | http://arxiv.org/abs/2612.17206 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-10 | PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent | http://arxiv.org/abs/2612.17172 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-10 | Real-Time VLAs with World Model Foresight | http://arxiv.org/abs/2612.17132 | <details><summary>展开</summary>待生成</details> |

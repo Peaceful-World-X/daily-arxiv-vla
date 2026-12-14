@@ -1,5 +1,343 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "link": "http://arxiv.org/abs/2612.19038",
+    "arxiv_id": "2612.19038",
+    "detail_path": "papers/2612.19038/",
+    "cover_path": "covers/2612.19038/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.19038.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "link": "http://arxiv.org/abs/2612.19034",
+    "arxiv_id": "2612.19034",
+    "detail_path": "papers/2612.19034/",
+    "cover_path": "covers/2612.19034/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.19034.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "link": "http://arxiv.org/abs/2612.19032",
+    "arxiv_id": "2612.19032",
+    "detail_path": "papers/2612.19032/",
+    "cover_path": "covers/2612.19032/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.19032.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "link": "http://arxiv.org/abs/2612.18668",
+    "arxiv_id": "2612.18668",
+    "detail_path": "papers/2612.18668/",
+    "cover_path": "covers/2612.18668/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.18668.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
+    "link": "http://arxiv.org/abs/2612.18383",
+    "arxiv_id": "2612.18383",
+    "detail_path": "papers/2612.18383/",
+    "cover_path": "covers/2612.18383/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.18383.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Beyond Task Success in Language-Conditioned Robotics",
+    "link": "http://arxiv.org/abs/2612.18169",
+    "arxiv_id": "2612.18169",
+    "detail_path": "papers/2612.18169/",
+    "cover_path": "covers/2612.18169/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.18169.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+    "link": "http://arxiv.org/abs/2612.18079",
+    "arxiv_id": "2612.18079",
+    "detail_path": "papers/2612.18079/",
+    "cover_path": "covers/2612.18079/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.18079.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+    "link": "http://arxiv.org/abs/2612.17963",
+    "arxiv_id": "2612.17963",
+    "detail_path": "papers/2612.17963/",
+    "cover_path": "covers/2612.17963/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17963.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+    "link": "http://arxiv.org/abs/2612.17955",
+    "arxiv_id": "2612.17955",
+    "detail_path": "papers/2612.17955/",
+    "cover_path": "covers/2612.17955/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17955.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.17896",
+    "arxiv_id": "2612.17896",
+    "detail_path": "papers/2612.17896/",
+    "cover_path": "covers/2612.17896/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+    "link": "http://arxiv.org/abs/2612.17870",
+    "arxiv_id": "2612.17870",
+    "detail_path": "papers/2612.17870/",
+    "cover_path": "covers/2612.17870/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17870.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+    "link": "http://arxiv.org/abs/2612.17766",
+    "arxiv_id": "2612.17766",
+    "detail_path": "papers/2612.17766/",
+    "cover_path": "covers/2612.17766/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17766.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+    "link": "http://arxiv.org/abs/2612.17748",
+    "arxiv_id": "2612.17748",
+    "detail_path": "papers/2612.17748/",
+    "cover_path": "covers/2612.17748/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.17748.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
     "date": "2026-12-10",
     "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
     "link": "http://arxiv.org/abs/2612.17206",
@@ -3048,7 +3386,7 @@
     "arxiv_id": "2612.08606",
     "detail_path": "papers/2612.08606/",
     "cover_path": "covers/2612.08606/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.08606.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -3074,7 +3412,7 @@
     "arxiv_id": "2612.08595",
     "detail_path": "papers/2612.08595/",
     "cover_path": "covers/2612.08595/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.08595.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -3100,7 +3438,7 @@
     "arxiv_id": "2612.08581",
     "detail_path": "papers/2612.08581/",
     "cover_path": "covers/2612.08581/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.08581.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -3126,7 +3464,7 @@
     "arxiv_id": "2612.08445",
     "detail_path": "papers/2612.08445/",
     "cover_path": "covers/2612.08445/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.08445.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -3152,7 +3490,7 @@
     "arxiv_id": "2612.08218",
     "detail_path": "papers/2612.08218/",
     "cover_path": "covers/2612.08218/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.08218.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
