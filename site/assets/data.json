@@ -1,5 +1,603 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "link": "http://arxiv.org/abs/2612.24998",
+    "arxiv_id": "2612.24998",
+    "detail_path": "papers/2612.24998/",
+    "cover_path": "covers/2612.24998/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24998.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "link": "http://arxiv.org/abs/2612.24999",
+    "arxiv_id": "2612.24999",
+    "detail_path": "papers/2612.24999/",
+    "cover_path": "covers/2612.24999/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24999.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+    "link": "http://arxiv.org/abs/2612.24864",
+    "arxiv_id": "2612.24864",
+    "detail_path": "papers/2612.24864/",
+    "cover_path": "covers/2612.24864/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24864.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+    "link": "http://arxiv.org/abs/2612.24820",
+    "arxiv_id": "2612.24820",
+    "detail_path": "papers/2612.24820/",
+    "cover_path": "covers/2612.24820/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24820.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+    "link": "http://arxiv.org/abs/2612.24777",
+    "arxiv_id": "2612.24777",
+    "detail_path": "papers/2612.24777/",
+    "cover_path": "covers/2612.24777/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24777.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
+    "link": "http://arxiv.org/abs/2612.24688",
+    "arxiv_id": "2612.24688",
+    "detail_path": "papers/2612.24688/",
+    "cover_path": "covers/2612.24688/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24688.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?",
+    "link": "http://arxiv.org/abs/2612.24678",
+    "arxiv_id": "2612.24678",
+    "detail_path": "papers/2612.24678/",
+    "cover_path": "covers/2612.24678/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24678.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
+    "link": "http://arxiv.org/abs/2612.24612",
+    "arxiv_id": "2612.24612",
+    "detail_path": "papers/2612.24612/",
+    "cover_path": "covers/2612.24612/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24612.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+    "link": "http://arxiv.org/abs/2612.24579",
+    "arxiv_id": "2612.24579",
+    "detail_path": "papers/2612.24579/",
+    "cover_path": "covers/2612.24579/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24579.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+    "link": "http://arxiv.org/abs/2612.24470",
+    "arxiv_id": "2612.24470",
+    "detail_path": "papers/2612.24470/",
+    "cover_path": "covers/2612.24470/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24470.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "link": "http://arxiv.org/abs/2612.24283",
+    "arxiv_id": "2612.24283",
+    "detail_path": "papers/2612.24283/",
+    "cover_path": "covers/2612.24283/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24283.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+    "link": "http://arxiv.org/abs/2612.24279",
+    "arxiv_id": "2612.24279",
+    "detail_path": "papers/2612.24279/",
+    "cover_path": "covers/2612.24279/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24279.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+    "link": "http://arxiv.org/abs/2612.24257",
+    "arxiv_id": "2612.24257",
+    "detail_path": "papers/2612.24257/",
+    "cover_path": "covers/2612.24257/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24257.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies",
+    "link": "http://arxiv.org/abs/2612.24176",
+    "arxiv_id": "2612.24176",
+    "detail_path": "papers/2612.24176/",
+    "cover_path": "covers/2612.24176/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24176.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining",
+    "link": "http://arxiv.org/abs/2612.24127",
+    "arxiv_id": "2612.24127",
+    "detail_path": "papers/2612.24127/",
+    "cover_path": "covers/2612.24127/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24127.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation",
+    "link": "http://arxiv.org/abs/2612.24082",
+    "arxiv_id": "2612.24082",
+    "detail_path": "papers/2612.24082/",
+    "cover_path": "covers/2612.24082/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.24082.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs",
+    "link": "http://arxiv.org/abs/2612.23995",
+    "arxiv_id": "2612.23995",
+    "detail_path": "papers/2612.23995/",
+    "cover_path": "covers/2612.23995/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23995.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+    "link": "http://arxiv.org/abs/2612.23894",
+    "arxiv_id": "2612.23894",
+    "detail_path": "papers/2612.23894/",
+    "cover_path": "covers/2612.23894/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23894.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+    "link": "http://arxiv.org/abs/2612.23741",
+    "arxiv_id": "2612.23741",
+    "detail_path": "papers/2612.23741/",
+    "cover_path": "covers/2612.23741/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23741.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+    "link": "http://arxiv.org/abs/2612.23701",
+    "arxiv_id": "2612.23701",
+    "detail_path": "papers/2612.23701/",
+    "cover_path": "covers/2612.23701/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23701.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+    "link": "http://arxiv.org/abs/2612.23524",
+    "arxiv_id": "2612.23524",
+    "detail_path": "papers/2612.23524/",
+    "cover_path": "covers/2612.23524/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+    "link": "http://arxiv.org/abs/2612.23479",
+    "arxiv_id": "2612.23479",
+    "detail_path": "papers/2612.23479/",
+    "cover_path": "covers/2612.23479/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.23105",
+    "arxiv_id": "2612.23105",
+    "detail_path": "papers/2612.23105/",
+    "cover_path": "covers/2612.23105/",
+    "paper_image_path": "",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
     "date": "2026-12-14",
     "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
     "link": "http://arxiv.org/abs/2612.22959",

@@ -1,5 +1,28 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-15 | Grounding Dexterous World Action Models in Physical Representations | http://arxiv.org/abs/2612.24998 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Hierarchical Policy Learning for Dexterous Manipulation: Status and Future | http://arxiv.org/abs/2612.24999 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | http://arxiv.org/abs/2612.24864 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention | http://arxiv.org/abs/2612.24820 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Predicting Semantic Latents for Robust and Efficient World-Action Models | http://arxiv.org/abs/2612.24777 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time | http://arxiv.org/abs/2612.24688 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed? | http://arxiv.org/abs/2612.24678 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly | http://arxiv.org/abs/2612.24612 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation | http://arxiv.org/abs/2612.24579 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video | http://arxiv.org/abs/2612.24470 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems | http://arxiv.org/abs/2612.24283 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution | http://arxiv.org/abs/2612.24279 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings | http://arxiv.org/abs/2612.24257 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies | http://arxiv.org/abs/2612.24176 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining | http://arxiv.org/abs/2612.24127 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation | http://arxiv.org/abs/2612.24082 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs | http://arxiv.org/abs/2612.23995 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference | http://arxiv.org/abs/2612.23894 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control | http://arxiv.org/abs/2612.23741 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation | http://arxiv.org/abs/2612.23701 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | A Few Minutes of Robot Motion Make Location Words Usable for a VLA | http://arxiv.org/abs/2612.23524 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-15 | GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance | http://arxiv.org/abs/2612.23479 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models | http://arxiv.org/abs/2612.23105 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | http://arxiv.org/abs/2612.22959 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs | http://arxiv.org/abs/2612.22954 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-14 | Collective Robot Learning through Shared Motor Experience | http://arxiv.org/abs/2612.22644 | <details><summary>展开</summary>待生成</details> |
