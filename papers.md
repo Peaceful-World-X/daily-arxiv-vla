@@ -1,5 +1,38 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-14 | AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots | http://arxiv.org/abs/2612.22959 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs | http://arxiv.org/abs/2612.22954 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Collective Robot Learning through Shared Motor Experience | http://arxiv.org/abs/2612.22644 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models | http://arxiv.org/abs/2612.22363 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation | http://arxiv.org/abs/2612.22290 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer | http://arxiv.org/abs/2612.22208 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Emerge-ICL: A Unified Interaction Context for Robot Use Agent System | http://arxiv.org/abs/2612.22199 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System | http://arxiv.org/abs/2612.22178 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training | http://arxiv.org/abs/2612.22083 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation | http://arxiv.org/abs/2612.21930 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier | http://arxiv.org/abs/2612.21809 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation | http://arxiv.org/abs/2612.21781 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies | http://arxiv.org/abs/2612.21757 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models | http://arxiv.org/abs/2612.21677 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models | http://arxiv.org/abs/2612.21666 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models | http://arxiv.org/abs/2612.21649 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning | http://arxiv.org/abs/2612.21448 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains | http://arxiv.org/abs/2612.21441 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs | http://arxiv.org/abs/2612.21396 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-14 | DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models | http://arxiv.org/abs/2612.21380 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | Which VLAs Learn a Grasp That Transfers to New Object Positions? | http://arxiv.org/abs/2612.21161 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding | http://arxiv.org/abs/2612.21044 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models | http://arxiv.org/abs/2612.21026 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement | http://arxiv.org/abs/2612.20857 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution | http://arxiv.org/abs/2612.20788 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-13 | Stage-Wise Deterministic Inference for Vision-Language-Action Models | http://arxiv.org/abs/2612.20552 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity | http://arxiv.org/abs/2612.20084 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies | http://arxiv.org/abs/2612.19947 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data | http://arxiv.org/abs/2612.19892 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies | http://arxiv.org/abs/2612.19798 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity | http://arxiv.org/abs/2612.19715 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-12 | Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation | http://arxiv.org/abs/2612.19612 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-11 | Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy | http://arxiv.org/abs/2612.19314 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-11 | ArcheOne-3D: Grounding Any 3D Object in the Wild | http://arxiv.org/abs/2612.19038 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-11 | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | http://arxiv.org/abs/2612.19034 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-11 | Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation | http://arxiv.org/abs/2612.19032 | <details><summary>展开</summary>待生成</details> |
