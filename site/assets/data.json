@@ -1,5 +1,317 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+    "link": "http://arxiv.org/abs/2612.26856",
+    "arxiv_id": "2612.26856",
+    "detail_path": "papers/2612.26856/",
+    "cover_path": "covers/2612.26856/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.26856.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+    "link": "http://arxiv.org/abs/2612.26742",
+    "arxiv_id": "2612.26742",
+    "detail_path": "papers/2612.26742/",
+    "cover_path": "covers/2612.26742/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.26742.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+    "link": "http://arxiv.org/abs/2612.26675",
+    "arxiv_id": "2612.26675",
+    "detail_path": "papers/2612.26675/",
+    "cover_path": "covers/2612.26675/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.26675.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+    "link": "http://arxiv.org/abs/2612.26459",
+    "arxiv_id": "2612.26459",
+    "detail_path": "papers/2612.26459/",
+    "cover_path": "covers/2612.26459/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.26459.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+    "link": "http://arxiv.org/abs/2612.25986",
+    "arxiv_id": "2612.25986",
+    "detail_path": "papers/2612.25986/",
+    "cover_path": "covers/2612.25986/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25986.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+    "link": "http://arxiv.org/abs/2612.25979",
+    "arxiv_id": "2612.25979",
+    "detail_path": "papers/2612.25979/",
+    "cover_path": "covers/2612.25979/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25979.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+    "link": "http://arxiv.org/abs/2612.25949",
+    "arxiv_id": "2612.25949",
+    "detail_path": "papers/2612.25949/",
+    "cover_path": "covers/2612.25949/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25949.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+    "link": "http://arxiv.org/abs/2612.25945",
+    "arxiv_id": "2612.25945",
+    "detail_path": "papers/2612.25945/",
+    "cover_path": "covers/2612.25945/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25945.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+    "link": "http://arxiv.org/abs/2612.25825",
+    "arxiv_id": "2612.25825",
+    "detail_path": "papers/2612.25825/",
+    "cover_path": "covers/2612.25825/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25825.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+    "link": "http://arxiv.org/abs/2612.25782",
+    "arxiv_id": "2612.25782",
+    "detail_path": "papers/2612.25782/",
+    "cover_path": "covers/2612.25782/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25782.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+    "link": "http://arxiv.org/abs/2612.25745",
+    "arxiv_id": "2612.25745",
+    "detail_path": "papers/2612.25745/",
+    "cover_path": "covers/2612.25745/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25745.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+    "link": "http://arxiv.org/abs/2612.25728",
+    "arxiv_id": "2612.25728",
+    "detail_path": "papers/2612.25728/",
+    "cover_path": "covers/2612.25728/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.25728.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
     "date": "2026-12-15",
     "title": "Grounding Dexterous World Action Models in Physical Representations",
     "link": "http://arxiv.org/abs/2612.24998",
@@ -526,7 +838,7 @@
     "arxiv_id": "2612.23524",
     "detail_path": "papers/2612.23524/",
     "cover_path": "covers/2612.23524/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23524.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -552,7 +864,7 @@
     "arxiv_id": "2612.23479",
     "detail_path": "papers/2612.23479/",
     "cover_path": "covers/2612.23479/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.23479.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -1124,7 +1436,7 @@
     "arxiv_id": "2612.21161",
     "detail_path": "papers/2612.21161/",
     "cover_path": "covers/2612.21161/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.21161.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -1150,7 +1462,7 @@
     "arxiv_id": "2612.21044",
     "detail_path": "papers/2612.21044/",
     "cover_path": "covers/2612.21044/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.21044.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -1176,7 +1488,7 @@
     "arxiv_id": "2612.21026",
     "detail_path": "papers/2612.21026/",
     "cover_path": "covers/2612.21026/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.21026.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",
@@ -1202,7 +1514,7 @@
     "arxiv_id": "2612.20857",
     "detail_path": "papers/2612.20857/",
     "cover_path": "covers/2612.20857/",
-    "paper_image_path": "",
+    "paper_image_path": "assets/paper-images/thumbs/2612.20857.webp",
     "preview_text": "待生成",
     "research_unit": "",
     "hook_text": "待生成",

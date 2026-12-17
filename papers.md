@@ -1,5 +1,17 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-16 | GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation | http://arxiv.org/abs/2612.26856 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation | http://arxiv.org/abs/2612.26742 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation | http://arxiv.org/abs/2612.26675 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies | http://arxiv.org/abs/2612.26459 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | EffectVLA: Grounding Action Representations through Effect Prediction | http://arxiv.org/abs/2612.25986 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | SeamPrune: One Visual-Token Pruner for Any Driving VLA | http://arxiv.org/abs/2612.25979 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing | http://arxiv.org/abs/2612.25949 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving | http://arxiv.org/abs/2612.25945 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs | http://arxiv.org/abs/2612.25825 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++ | http://arxiv.org/abs/2612.25782 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos | http://arxiv.org/abs/2612.25745 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation | http://arxiv.org/abs/2612.25728 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | Grounding Dexterous World Action Models in Physical Representations | http://arxiv.org/abs/2612.24998 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | Hierarchical Policy Learning for Dexterous Manipulation: Status and Future | http://arxiv.org/abs/2612.24999 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-15 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | http://arxiv.org/abs/2612.24864 | <details><summary>展开</summary>待生成</details> |
