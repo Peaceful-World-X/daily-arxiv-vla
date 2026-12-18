@@ -1,5 +1,21 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-17 | EgoCraft: A Recipe for Turning Human Experience into Robot Skills | http://arxiv.org/abs/2612.29351 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation | http://arxiv.org/abs/2612.29342 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving | http://arxiv.org/abs/2612.29249 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising | http://arxiv.org/abs/2612.29037 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation | http://arxiv.org/abs/2612.28978 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Native-RUA: Learning to Use Robots Beyond Action Policies | http://arxiv.org/abs/2612.28879 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation | http://arxiv.org/abs/2612.28667 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals | http://arxiv.org/abs/2612.28606 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | http://arxiv.org/abs/2612.28459 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation? | http://arxiv.org/abs/2612.28344 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference | http://arxiv.org/abs/2612.28082 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms | http://arxiv.org/abs/2612.28003 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies | http://arxiv.org/abs/2612.27871 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | Improving Generalist Policies via Contrastive Flow at Test-Time | http://arxiv.org/abs/2612.27445 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks | http://arxiv.org/abs/2612.27404 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-16 | ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation | http://arxiv.org/abs/2612.27334 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-16 | GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation | http://arxiv.org/abs/2612.26856 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-16 | Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation | http://arxiv.org/abs/2612.26742 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-16 | Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation | http://arxiv.org/abs/2612.26675 | <details><summary>展开</summary>待生成</details> |
