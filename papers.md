@@ -1,5 +1,23 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-18 | Refusal Does Not Reliably Generalize When Models Are Embodied | http://arxiv.org/abs/2612.31228 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models | http://arxiv.org/abs/2612.30686 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success | http://arxiv.org/abs/2612.30564 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning | http://arxiv.org/abs/2612.30528 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models | http://arxiv.org/abs/2612.30380 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models | http://arxiv.org/abs/2612.30283 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies | http://arxiv.org/abs/2612.30271 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs | http://arxiv.org/abs/2612.30211 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | Harnessing Frontier Models for Closed-Loop Driving | http://arxiv.org/abs/2612.30158 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications | http://arxiv.org/abs/2612.30140 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning | http://arxiv.org/abs/2612.30083 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | RoLT: Robot Learning with Text | http://arxiv.org/abs/2612.30082 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models | http://arxiv.org/abs/2612.30045 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | EventVLA: Where Actions Meet the World | http://arxiv.org/abs/2612.29910 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-18 | DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs | http://arxiv.org/abs/2612.29869 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations? | http://arxiv.org/abs/2612.29585 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models | http://arxiv.org/abs/2612.29539 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-17 | Hyper-Dynamic Robot Manipulation | http://arxiv.org/abs/2612.29536 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | EgoCraft: A Recipe for Turning Human Experience into Robot Skills | http://arxiv.org/abs/2612.29351 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation | http://arxiv.org/abs/2612.29342 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-17 | Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving | http://arxiv.org/abs/2612.29249 | <details><summary>展开</summary>待生成</details> |

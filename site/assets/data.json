@@ -1,5 +1,473 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+    "link": "http://arxiv.org/abs/2612.31228",
+    "arxiv_id": "2612.31228",
+    "detail_path": "papers/2612.31228/",
+    "cover_path": "covers/2612.31228/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.31228.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.30686",
+    "arxiv_id": "2612.30686",
+    "detail_path": "papers/2612.30686/",
+    "cover_path": "covers/2612.30686/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30686.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+    "link": "http://arxiv.org/abs/2612.30564",
+    "arxiv_id": "2612.30564",
+    "detail_path": "papers/2612.30564/",
+    "cover_path": "covers/2612.30564/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30564.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning",
+    "link": "http://arxiv.org/abs/2612.30528",
+    "arxiv_id": "2612.30528",
+    "detail_path": "papers/2612.30528/",
+    "cover_path": "covers/2612.30528/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30528.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.30380",
+    "arxiv_id": "2612.30380",
+    "detail_path": "papers/2612.30380/",
+    "cover_path": "covers/2612.30380/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30380.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+    "link": "http://arxiv.org/abs/2612.30283",
+    "arxiv_id": "2612.30283",
+    "detail_path": "papers/2612.30283/",
+    "cover_path": "covers/2612.30283/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30283.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+    "link": "http://arxiv.org/abs/2612.30271",
+    "arxiv_id": "2612.30271",
+    "detail_path": "papers/2612.30271/",
+    "cover_path": "covers/2612.30271/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30271.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+    "link": "http://arxiv.org/abs/2612.30211",
+    "arxiv_id": "2612.30211",
+    "detail_path": "papers/2612.30211/",
+    "cover_path": "covers/2612.30211/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30211.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Harnessing Frontier Models for Closed-Loop Driving",
+    "link": "http://arxiv.org/abs/2612.30158",
+    "arxiv_id": "2612.30158",
+    "detail_path": "papers/2612.30158/",
+    "cover_path": "covers/2612.30158/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30158.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications",
+    "link": "http://arxiv.org/abs/2612.30140",
+    "arxiv_id": "2612.30140",
+    "detail_path": "papers/2612.30140/",
+    "cover_path": "covers/2612.30140/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30140.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning",
+    "link": "http://arxiv.org/abs/2612.30083",
+    "arxiv_id": "2612.30083",
+    "detail_path": "papers/2612.30083/",
+    "cover_path": "covers/2612.30083/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30083.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#316b57",
+      "to": "#8bb174",
+      "spot": "#d9e7c7",
+      "ink": "#fbfff6",
+      "muted": "rgba(251, 255, 246, 0.82)",
+      "chip": "rgba(251, 255, 246, 0.16)",
+      "stroke": "rgba(251, 255, 246, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "RoLT: Robot Learning with Text",
+    "link": "http://arxiv.org/abs/2612.30082",
+    "arxiv_id": "2612.30082",
+    "detail_path": "papers/2612.30082/",
+    "cover_path": "covers/2612.30082/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30082.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+    "link": "http://arxiv.org/abs/2612.30045",
+    "arxiv_id": "2612.30045",
+    "detail_path": "papers/2612.30045/",
+    "cover_path": "covers/2612.30045/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.30045.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#3f6ee8",
+      "to": "#6fa7ff",
+      "spot": "#d5e6ff",
+      "ink": "#f7fbff",
+      "muted": "rgba(247, 251, 255, 0.82)",
+      "chip": "rgba(247, 251, 255, 0.16)",
+      "stroke": "rgba(247, 251, 255, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "EventVLA: Where Actions Meet the World",
+    "link": "http://arxiv.org/abs/2612.29910",
+    "arxiv_id": "2612.29910",
+    "detail_path": "papers/2612.29910/",
+    "cover_path": "covers/2612.29910/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.29910.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#ef6c3f",
+      "to": "#f6b13d",
+      "spot": "#ffd59c",
+      "ink": "#fff8ef",
+      "muted": "rgba(255, 248, 239, 0.82)",
+      "chip": "rgba(255, 248, 239, 0.16)",
+      "stroke": "rgba(255, 248, 239, 0.26)"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+    "link": "http://arxiv.org/abs/2612.29869",
+    "arxiv_id": "2612.29869",
+    "detail_path": "papers/2612.29869/",
+    "cover_path": "covers/2612.29869/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.29869.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+    "link": "http://arxiv.org/abs/2612.29585",
+    "arxiv_id": "2612.29585",
+    "detail_path": "papers/2612.29585/",
+    "cover_path": "covers/2612.29585/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.29585.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#177e89",
+      "to": "#5ec2a8",
+      "spot": "#c5f0de",
+      "ink": "#f5fffb",
+      "muted": "rgba(245, 255, 251, 0.82)",
+      "chip": "rgba(245, 255, 251, 0.16)",
+      "stroke": "rgba(245, 255, 251, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+    "link": "http://arxiv.org/abs/2612.29539",
+    "arxiv_id": "2612.29539",
+    "detail_path": "papers/2612.29539/",
+    "cover_path": "covers/2612.29539/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.29539.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#d84f61",
+      "to": "#f29c6b",
+      "spot": "#ffd6c4",
+      "ink": "#fff7f4",
+      "muted": "rgba(255, 247, 244, 0.82)",
+      "chip": "rgba(255, 247, 244, 0.16)",
+      "stroke": "rgba(255, 247, 244, 0.24)"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Hyper-Dynamic Robot Manipulation",
+    "link": "http://arxiv.org/abs/2612.29536",
+    "arxiv_id": "2612.29536",
+    "detail_path": "papers/2612.29536/",
+    "cover_path": "covers/2612.29536/",
+    "paper_image_path": "assets/paper-images/thumbs/2612.29536.webp",
+    "preview_text": "待生成",
+    "research_unit": "",
+    "hook_text": "待生成",
+    "key_points": [
+      "待生成"
+    ],
+    "reading_minutes": 1,
+    "section_count": 1,
+    "cover_theme": {
+      "from": "#6f4cc9",
+      "to": "#c57be8",
+      "spot": "#efd9ff",
+      "ink": "#fdf7ff",
+      "muted": "rgba(253, 247, 255, 0.82)",
+      "chip": "rgba(253, 247, 255, 0.16)",
+      "stroke": "rgba(253, 247, 255, 0.24)"
+    }
+  },
+  {
     "date": "2026-12-17",
     "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
     "link": "http://arxiv.org/abs/2612.29351",
