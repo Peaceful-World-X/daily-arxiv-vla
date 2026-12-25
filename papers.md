@@ -1,5 +1,21 @@
 | 日期 | 标题 | 链接 | 简要总结 |
 | --- | --- | --- | --- |
+| 2026-12-24 | WAM Beats VLA on Most Tasks in a Controlled Comparison | http://arxiv.org/abs/2612.41454 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections | http://arxiv.org/abs/2612.41273 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs | http://arxiv.org/abs/2612.41128 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models | http://arxiv.org/abs/2612.41035 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | $η_0$: On the Emergence of Robot Use Capabilities in Agentic Models | http://arxiv.org/abs/2612.40976 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation | http://arxiv.org/abs/2612.40948 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | ORIGIN-0: Embracing Action-Centric Physical AI Pretraining | http://arxiv.org/abs/2612.40796 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation | http://arxiv.org/abs/2612.40741 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation | http://arxiv.org/abs/2612.40608 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | GRAM: Geometric Relational Action Model for Robotic Manipulation | http://arxiv.org/abs/2612.40603 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation | http://arxiv.org/abs/2612.40587 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models | http://arxiv.org/abs/2612.40558 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model | http://arxiv.org/abs/2612.40330 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-24 | Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving | http://arxiv.org/abs/2612.40282 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | http://arxiv.org/abs/2612.40013 | <details><summary>展开</summary>待生成</details> |
+| 2026-12-23 | What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing | http://arxiv.org/abs/2612.39999 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking | http://arxiv.org/abs/2612.39048 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation | http://arxiv.org/abs/2612.38688 | <details><summary>展开</summary>待生成</details> |
 | 2026-12-23 | Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning | http://arxiv.org/abs/2612.38580 | <details><summary>展开</summary>待生成</details> |
